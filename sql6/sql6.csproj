@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="MusicalCollectiom\MusicalCollection_sql_tables\" />
+    <Folder Include="MusicalCollectiom\MusicalCollection_sql_process\" />
+    <Folder Include="MusicalCollectiom\MusicalShop_data\" />
+    <Folder Include="Sport_shop\sport_shop_tables\" />
+    <Folder Include="Sport_shop\Sport_shop_proces\" />
+    <Folder Include="Sport_shop\sport_shop_data\" />
+  </ItemGroup>
+
+</Project>
